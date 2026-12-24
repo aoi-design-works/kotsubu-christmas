@@ -29,6 +29,7 @@ h1:focus, h2:focus { outline: none; }
   min-height: 100vh;
   min-height: 100svh;
   margin: 0 auto;
+  color: #165b33;
 }
 .screen {
   min-height: 844px;
@@ -70,7 +71,7 @@ h1:focus, h2:focus { outline: none; }
 .top-heading { font-family: var(--english); font-size: 15px; line-height: 1.55; }
 .year { margin-bottom: 7px; }
 .top-title { font-size: 15px; font-weight: 400; }
-.holiday { margin-top: 18px; font-size: 16px; }
+.holiday { margin-top: 18px; font-size: 16px; font-weight: 300;}
 .top-image {
   width: 100%;
   height: auto;
