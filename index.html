@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffbf3">
+  <meta name="description" content="好きなクリスマスアイテムを選んで、こつぶのクリスマスカードを受け取ろう！">
+  <title>KOTSUBU CHRISTMAS MAKER</title>
+  <link rel="icon" href="image/star.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="maker" id="maker">
+    <!-- TOP -->
+    <section class="screen top-screen" id="top" aria-labelledby="top-title">
+      <header class="top-heading">
+        <p class="year" lang="en">2026</p>
+        <h1 class="top-title" id="top-title" lang="en" tabindex="-1">KOTSUBU CHRISTMAS MAKER</h1>
+        <p class="holiday" lang="en">Happy Holidays!</p>
+      </header>
+      <img class="top-image" src="image/top.png" alt="クリスマスツリーと星に囲まれたこつぶ" width="2356" height="2368" fetchpriority="high">
+      <p class="intro">あなたが気に入ったアイテムを選んで、<br class="desktop-break">こつぶのクリスマスカードを受け取ろう！</p>
+      <button class="button primary start-button" id="start" type="button"><span lang="en">START</span><span class="arrow" aria-hidden="true">⟶</span></button>
+    </section>
+
+    <!-- STEP 01 -->
+    <section class="screen step-screen" id="step1" aria-labelledby="step1-title" hidden>
+      <div class="progress" aria-label="全3ステップのうち1">
+        <div class="step-dots" aria-hidden="true"><span class="dot active"></span><span class="connector"></span><span class="dot"></span><span class="connector"></span><span class="dot"></span></div>
+        <p lang="en">STEP&nbsp; 01</p>
+      </div>
+      <h2 class="step-title" id="step1-title" tabindex="-1">クリスマスアイテムを選ぼう！</h2>
+      <fieldset class="item-list" aria-labelledby="step1-title">
+        <label class="item">
+          <input type="radio" name="step1" value="santa">
+          <span class="item-name"><span lang="en">A</span> サンタの帽子</span>
+          <span class="item-frame"><img src="image/santa.png" alt="" width="140" height="142"></span>
+        </label>
+        <label class="item">
+          <input type="radio" name="step1" value="reindeer">
+          <span class="item-name"><span lang="en">B</span> トナカイ</span>
+          <span class="item-frame"><img src="image/reindeer.png" alt="" width="140" height="142"></span>
+        </label>
+        <label class="item">
+          <input type="radio" name="step1" value="present">
+          <span class="item-name"><span lang="en">C</span> プレゼント</span>
+          <span class="item-frame"><img src="image/present.png" alt="" width="140" height="142"></span>
+        </label>
+      </fieldset>
+      <button type="button" class="button primary next-button" data-next="step2" disabled><span lang="en">NEXT</span><span class="arrow" aria-hidden="true">⟶</span></button>
+    </section>
+
+    <!-- STEP 02 -->
+    <section class="screen step-screen" id="step2" aria-labelledby="step2-title" hidden>
+      <div class="progress" aria-label="全3ステップのうち2">
+        <div class="step-dots" aria-hidden="true"><span class="dot"></span><span class="connector"></span><span class="dot active"></span><span class="connector"></span><span class="dot"></span></div>
+        <p lang="en">STEP&nbsp; 02</p>
+      </div>
+      <h2 class="step-title" id="step2-title" tabindex="-1">次は何を選ぶかな？</h2>
+      <fieldset class="item-list" aria-labelledby="step2-title">
+        <label class="item">
+          <input type="radio" name="step2" value="snowman">
+          <span class="item-name"><span lang="en">A</span> 雪だるま</span>
+          <span class="item-frame"><img src="image/snowman.png" alt="" width="140" height="142"></span>
+        </label>
+        <label class="item">
+          <input type="radio" name="step2" value="tree">
+          <span class="item-name"><span lang="en">B</span> クリスマスツリー</span>
+          <span class="item-frame"><img src="image/tree.png" alt="" width="140" height="142"></span>
+        </label>
+        <label class="item">
+          <input type="radio" name="step2" value="stocking">
+          <span class="item-name"><span lang="en">C</span> くつした</span>
+          <span class="item-frame"><img src="image/stocking.png" alt="" width="140" height="142"></span>
+        </label>
+      </fieldset>
+      <button type="button" class="button primary next-button" data-next="step3" disabled><span lang="en">NEXT</span><span class="arrow" aria-hidden="true">⟶</span></button>
+    </section>
+
+    <!-- STEP 03 -->
+    <section class="screen step-screen" id="step3" aria-labelledby="step3-title" hidden>
+      <div class="progress" aria-label="全3ステップのうち3">
+        <div class="step-dots" aria-hidden="true"><span class="dot"></span><span class="connector"></span><span class="dot"></span><span class="connector"></span><span class="dot active"></span></div>
+        <p lang="en">STEP&nbsp; 03</p>
+      </div>
+      <h2 class="step-title" id="step3-title" tabindex="-1">さいごの仕上げ、どれにする？</h2>
+      <fieldset class="item-list" aria-labelledby="step3-title">
+        <label class="item">
+          <input type="radio" name="step3" value="cookieman">
+          <span class="item-name"><span lang="en">A</span> クッキーマン</span>
+          <span class="item-frame"><img src="image/cookieman.png" alt="" width="140" height="142"></span>
+        </label>
+        <label class="item">
+          <input type="radio" name="step3" value="wreath">
+          <span class="item-name"><span lang="en">B</span> リース</span>
+          <span class="item-frame"><img src="image/wreath.png" alt="" width="140" height="142"></span>
+        </label>
+        <label class="item">
+          <input type="radio" name="step3" value="star">
+          <span class="item-name"><span lang="en">C</span> ほし</span>
+          <span class="item-frame"><img src="image/star.png" alt="" width="140" height="142"></span>
+        </label>
+      </fieldset>
+      <button type="button" class="button primary next-button" data-next="result" disabled><span lang="en">NEXT</span><span class="arrow" aria-hidden="true">⟶</span></button>
+    </section>
+
+    <!-- RESULT -->
+    <section class="screen result-screen" id="result" aria-labelledby="result-title" hidden>
+      <header class="result-heading">
+        <h2 id="result-title" tabindex="-1">じゃじゃーん！</h2>
+        <p>こつぶから、ちいさな<br>クリスマスプレゼント</p>
+      </header>
+      <p class="merry" lang="en">Merry Christmas!</p>
+      <div class="result-preview">
+        <img id="result-image" alt="こつぶのクリスマスカード" width="226" height="226">
+      </div>
+      <a id="download" class="button primary save-button" download>画像を保存する<span class="arrow" aria-hidden="true">⟶</span></a>
+      <p id="save-note" class="save-note">保存できないときは、画像を長押ししてね。</p>
+      <div class="result-message" lang="en">
+        <p>A little Christmas gift from Kotsubu and me.</p>
+        <p>Hope it brings a smile to your face.</p>
+        <p>Thank you, always!</p>
+      </div>
+      <button class="button secondary" id="restart" type="button">もう一度作る</button>
+      <footer class="copyright" lang="en">© KOTSUBU 2026</footer>
+    </section>
+    <noscript><p class="noscript">遊ぶにはJavaScriptを有効にしてください。</p></noscript>
+  </main>
+</body>
+</html>
