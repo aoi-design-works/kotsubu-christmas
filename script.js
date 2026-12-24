@@ -2,7 +2,7 @@
 
 /* GA4を使うときだけ、測定ID（G-XXXXXXXXXX）を入れてください。
    空欄の間はGoogle Analyticsへデータを送信しません。 */
-const GA4_ID = "";
+const GA4_ID = "G-V5V2N22W4P";
 
 if (/^G-[A-Z0-9]+$/i.test(GA4_ID)) {
   window.dataLayer = window.dataLayer || [];
